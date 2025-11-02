@@ -64,6 +64,8 @@ from flask import Flask, request, render_template
 from tensorflow.keras.models import load_model
 import tensorflow as tf
 
+import utils.transport
+import utils.session
 # --- Paths & Flask ---
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 # If your HTML files are in the project root (index.html, about.html, doc.html)
